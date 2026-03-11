@@ -1,2 +1,2 @@
-# Materia:Programa o Orientada a Objetos
+# Matéria: Programação o Orientada a Objetos
 Conteúdos e atividades da matéria em java.
